@@ -84,7 +84,7 @@ export default function LegalPage({
       <div className="mx-auto grid max-w-[1280px] grid-cols-[repeat(auto-fit,minmax(min(100%,240px),1fr))] items-start gap-14 px-[26px] pt-14 pb-20">
         <nav
           aria-label="On this page"
-          className="sticky top-24 flex max-w-[280px] flex-col gap-[2px]"
+          className="flex max-w-[280px] flex-col gap-[2px] lg:sticky lg:top-24"
         >
           <div className="pb-3 font-mono text-[10px] tracking-[0.18em] text-ink/66">CONTENTS</div>
           {sections.map((section) => (
