@@ -16,7 +16,7 @@ export default function Page() {
     <LegalPage
       title={TITLE}
       intro={SCOPE}
-      updated="23 DECEMBER 2026"
+      updated="24 DECEMBER 2026"
       sections={wingbyPrivacySections}
       headerLinks={[]}
       footerLinks={[{ label: 'Home', href: routes.home }]}

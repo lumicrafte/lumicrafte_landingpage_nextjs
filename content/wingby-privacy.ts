@@ -60,7 +60,7 @@ export const wingbyPrivacySections: LegalSection[] = [
     title: 'Advertising',
     paras: [
       "Wingby for Mac shows no ads. On iPhone, iPad and Android, the free version of Wingby shows ads. They are provided by Google AdMob, which may collect and use information such as your device's advertising identifier, IP address, rough location derived from it, and how you interact with ads, to show and measure ads and to prevent fraud. We ask Google for non-personalized ads only, which are not based on your past activity. We do not track you across other companies' apps, and on iPhone and iPad we do not request access to your advertising identifier. Where the law requires it, such as in Europe, you are asked for your ad privacy choices before ads are shown. On Android, you can reset or delete your advertising ID in your device settings.",
-      "Ads may appear while a transfer is running, when it finishes and in your history. They have no access to your files, file names or the devices you connect to. Google's use of data is described in its policy at https://policies.google.com/technologies/ads.",
+      "Ads may appear on the Send and Receive screens, while a transfer is running, when it finishes and in your history. They have no access to your files, file names or the devices you connect to. Google's use of data is described in its policy at https://policies.google.com/technologies/ads.",
       'Buying Wingby Pro removes all ads. When you have Pro, no ad partner is contacted.',
     ],
     links: [
