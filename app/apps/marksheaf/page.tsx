@@ -10,7 +10,7 @@ const PRIVACY = '/apps/marksheaf/privacy';
 const SUPPORT_EMAIL = 'support@lumicrafte.com';
 const TAGLINE = 'Markdown and AI answers to clean PDFs.';
 const DESCRIPTION =
-  'Marksheaf turns AI answers, Markdown notes and README files into well-styled PDFs on your phone. Tables, code and math come out right. Works offline, with no account and no ads.';
+  'Marksheaf turns AI answers, Markdown notes and README files into well-styled PDFs on your phone. Tables, code and math come out right. Works offline, with no account. Free with a small ad, or go Pro for no ads.';
 
 export const metadata: Metadata = {
   title: 'Marksheaf',

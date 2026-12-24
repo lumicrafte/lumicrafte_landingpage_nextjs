@@ -8,8 +8,8 @@ export const marksheafPrivacySections: LegalSection[] = [
     items: [
       'Marksheaf turns your text and Markdown files into PDFs on your phone. It works offline, and your documents are never sent to us.',
       'There is no sign-up, no account and no email address.',
-      'The app has no ads, no analytics, no crash reporting tool and no tracking.',
-      'Marksheaf collects no personal data.',
+      'Free users see a banner ad from Google AdMob. Marksheaf Pro has no ads.',
+      'We collect no personal data ourselves. The app has no analytics and no crash reporting tool of its own.',
     ],
   },
   {
@@ -36,14 +36,36 @@ export const marksheafPrivacySections: LegalSection[] = [
     id: 'permissions',
     title: 'Permissions',
     paras: [
-      'Marksheaf does not ask for camera, microphone, location, contacts or photo library access. You pick the files you open, and the app receives only those files.',
+      'Marksheaf does not ask for camera, microphone, location, contacts or photo library access. You pick the files you open, and the app receives only those files. On iPhone, the app asks for permission to track, which is used only for ads as described above.',
     ],
   },
   {
-    id: 'advertising-id',
-    title: 'Advertising ID',
+    id: 'ads',
+    title: 'Ads',
     paras: [
-      'The app does not read your advertising ID and does not track you across other apps or websites.',
+      'If you use Marksheaf for free, the app shows a banner ad on the documents screen. Ads are never shown in the editor, the preview, while exporting, or inside your PDFs. Marksheaf Pro removes all ads.',
+      'Ads are provided by Google AdMob. To show and measure ads, Google may collect:',
+    ],
+    items: [
+      'Device identifiers, including the advertising ID on Android and, only if you allow tracking, the IDFA on iPhone.',
+      'Your approximate location, worked out from your IP address.',
+      'How you interact with ads, such as views and taps.',
+      'Diagnostic information, such as app performance and crashes of the ad component.',
+    ],
+  },
+  {
+    id: 'ad-choices',
+    title: 'Your ad choices',
+    paras: [
+      'Google uses this information under the Google privacy policy. Your documents and the text you write are never shared with Google or any ad network.',
+      'Read How Google uses information from sites or apps that use its services.',
+      'In the EEA, the UK and Switzerland, the app asks for your consent before ads are shown, and you can change your choice at any time in Settings, under Privacy choices.',
+      'On iPhone, the app asks for permission to track. If you say no, the IDFA is not shared, and you can change this later in your iPhone settings under Privacy & Security, then Tracking.',
+      'On Android, you can reset or delete your advertising ID in your phone settings under Google, then Ads.',
+    ],
+    links: [
+      { text: 'Google privacy policy', href: 'https://policies.google.com/privacy' },
+      { text: 'How Google uses information from sites or apps that use its services', href: 'https://policies.google.com/technologies/partner-sites' },
     ],
   },
   {
@@ -73,8 +95,8 @@ export const marksheafPrivacySections: LegalSection[] = [
     paras: [],
     items: [
       'Upload your documents or PDFs to us.',
-      'Sell or share your personal information.',
-      'Track you across other apps or websites.',
+      'Sell your personal information.',
+      'Share your documents or the text you write with anyone, including ad networks.',
       'Require an account or contact details to use the app.',
     ],
   },
