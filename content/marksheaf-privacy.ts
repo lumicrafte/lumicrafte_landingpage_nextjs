@@ -29,6 +29,7 @@ export const marksheafPrivacySections: LegalSection[] = [
     ],
     after: [
       'Documents are converted on your phone. Pictures in a document are shown only from your phone; the app does not load anything from the internet to render it.',
+      'If you choose a Google Fonts family (a Pro feature), the app downloads it once from Google (fonts.googleapis.com and fonts.gstatic.com) and keeps it on your phone. Google sees your phone\u2019s IP address and device type for that download. Nothing from your documents is sent.',
       'When you share or export a document or PDF, it goes to the app or place you choose and is then handled under that app or service\u2019s own terms.',
     ],
   },
